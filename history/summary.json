@@ -125,16 +125,16 @@
     "url": "https://test.cdn.tiekoetter.cloud",
     "icon": "https://icons.duckduckgo.com/ip3/test.cdn.tiekoetter.cloud.ico",
     "slug": "cdn-tiekoetter-cloud",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.74%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "98.73%",
     "uptimeYear": "99.89%",
     "time": 129,
-    "timeDay": 69,
-    "timeWeek": 108,
-    "timeMonth": 145,
+    "timeDay": 126,
+    "timeWeek": 117,
+    "timeMonth": 146,
     "timeYear": 125,
     "dailyMinutesDown": {
       "2026-11-15": 9,
@@ -142,7 +142,7 @@
       "2026-11-17": 214,
       "2026-11-18": 95,
       "2026-11-23": 10,
-      "2026-12-14": 1
+      "2026-12-14": 5
     }
   },
   {
