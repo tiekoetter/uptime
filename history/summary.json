@@ -4,10 +4,10 @@
     "url": "https://www.tiekoetter.net",
     "icon": "https://icons.duckduckgo.com/ip3/www.tiekoetter.net.ico",
     "slug": "tiekoetter-net",
-    "status": "up",
+    "status": "down",
     "uptime": "99.06%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.95%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.94%",
     "time": 760,
@@ -42,7 +42,8 @@
       "2026-10-10": 21,
       "2026-10-18": 14,
       "2026-11-17": 4,
-      "2026-12-17": 5
+      "2026-12-17": 5,
+      "2026-12-21": 1
     }
   },
   {
@@ -50,13 +51,13 @@
     "url": "https://www.as.tiekoetter.net",
     "icon": "https://icons.duckduckgo.com/ip3/www.as.tiekoetter.net.ico",
     "slug": "as-tiekoetter-net-as-208694",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 729,
+    "time": 730,
     "timeDay": 586,
     "timeWeek": 747,
     "timeMonth": 819,
@@ -82,7 +83,8 @@
       "2026-10-04": 5,
       "2026-10-05": 16,
       "2026-10-10": 12,
-      "2026-10-18": 9
+      "2026-10-18": 9,
+      "2026-12-21": 1
     }
   },
   {
@@ -90,10 +92,10 @@
     "url": "https://www.tiekoetter.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.tiekoetter.com.ico",
     "slug": "tiekoetter-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
     "time": 1016,
@@ -118,7 +120,8 @@
       "2026-10-05": 11,
       "2026-10-10": 5,
       "2026-10-18": 9,
-      "2026-10-21": 1035
+      "2026-10-21": 1035,
+      "2026-12-21": 1
     }
   },
   {
@@ -229,13 +232,13 @@
     "url": "https://searx.tiekoetter.com",
     "icon": "https://icons.duckduckgo.com/ip3/searx.tiekoetter.com.ico",
     "slug": "searx-tiekoetter-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.95%",
     "uptimeWeek": "93.38%",
     "uptimeMonth": "98.48%",
     "uptimeYear": "99.82%",
-    "time": 991,
+    "time": 992,
     "timeDay": 562,
     "timeWeek": 4452,
     "timeMonth": 1743,
@@ -256,7 +259,8 @@
       "2026-09-08": 7,
       "2026-10-05": 7,
       "2026-10-18": 2,
-      "2026-12-15": 667
+      "2026-12-15": 667,
+      "2026-12-21": 1
     }
   },
   {
@@ -429,7 +433,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/translate.tiekoetter.com.ico",
     "slug": "translate-tiekoetter-com",
     "status": "up",
-    "uptime": "50.19%",
+    "uptime": "50.20%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
