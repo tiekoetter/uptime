@@ -268,17 +268,17 @@
     "url": "https://invidious.tiekoetter.com",
     "icon": "https://icons.duckduckgo.com/ip3/invidious.tiekoetter.com.ico",
     "slug": "invidious-tiekoetter-com",
-    "status": "down",
+    "status": "up",
     "uptime": "98.76%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.91%",
-    "time": 776,
-    "timeDay": 1002,
-    "timeWeek": 802,
-    "timeMonth": 731,
-    "timeYear": 682,
+    "time": 775,
+    "timeDay": 997,
+    "timeWeek": 819,
+    "timeMonth": 739,
+    "timeYear": 683,
     "dailyMinutesDown": {
       "2025-12-29": 60,
       "2025-12-31": 120,
@@ -298,7 +298,7 @@
       "2026-08-30": 7,
       "2026-09-01": 11,
       "2026-12-26": 5,
-      "2026-12-27": 1
+      "2026-12-27": 5
     }
   },
   {
