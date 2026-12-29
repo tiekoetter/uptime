@@ -129,10 +129,10 @@
     "url": "https://test.cdn.tiekoetter.cloud",
     "icon": "https://icons.duckduckgo.com/ip3/test.cdn.tiekoetter.cloud.ico",
     "slug": "cdn-tiekoetter-cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.89%",
     "time": 129,
@@ -141,12 +141,13 @@
     "timeMonth": 111,
     "timeYear": 125,
     "dailyMinutesDown": {
-      "2026-11-15": 9,
+      "2026-11-15": 4,
       "2026-11-16": 242,
       "2026-11-17": 214,
       "2026-11-18": 95,
       "2026-11-23": 10,
-      "2026-12-14": 5
+      "2026-12-14": 5,
+      "2026-12-29": 1
     }
   },
   {
@@ -278,7 +279,7 @@
     "timeDay": 919,
     "timeWeek": 893,
     "timeMonth": 748,
-    "timeYear": 684,
+    "timeYear": 685,
     "dailyMinutesDown": {
       "2025-12-31": 120,
       "2026-01-01": 30,
@@ -433,7 +434,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/translate.tiekoetter.com.ico",
     "slug": "translate-tiekoetter-com",
     "status": "up",
-    "uptime": "50.95%",
+    "uptime": "51.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
